@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rajah\\Documents\\AuthWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250809103038_role-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthWebApi\\Migrations\\20250809103038_role-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\authwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\authwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\data\\authwebapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\data\\authwebapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250808120907_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AuthWebApi\\Migrations\\20250808120907_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|c:\\users\\rajah\\documents\\authwebapi\\authwebapi\\migrations\\20250808120511_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{520B8437-92BA-42F1-AED8-16546D377D8C}|AuthWebApi\\AuthWebApi.csproj|solutionrelative:authwebapi\\migrations\\20250808120511_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250809103038_role-added.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250809103038_role-added.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Migrations\\20250809103038_role-added.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250809103038_role-added.cs",
+              "RelativeToolTip": "AuthWebApi\\Migrations\\20250809103038_role-added.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAABQPREAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:30:38.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Services\\AuthService.cs",
+              "RelativeToolTip": "AuthWebApi\\Services\\AuthService.cs",
+              "ViewState": "AgIAADYAAAAAMJqZmZnpvygAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:35:38.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthWebApiContext.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Data\\AuthWebApiContext.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Data\\AuthWebApiContext.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Data\\AuthWebApiContext.cs",
+              "RelativeToolTip": "AuthWebApi\\Data\\AuthWebApiContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:45:55.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthWebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\appsettings.json",
+              "RelativeToolTip": "AuthWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T10:16:49.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Program.cs",
+              "RelativeToolTip": "AuthWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAACMmZmZmRkxwB0AAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:29:38.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Controllers\\AuthController.cs*",
+              "RelativeToolTip": "AuthWebApi\\Controllers\\AuthController.cs*",
+              "ViewState": "AgIAACwAAABAMTMzMzMswDgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:54:17.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Entities\\User.cs",
+              "RelativeToolTip": "AuthWebApi\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAALTMzMzMfwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:50:01.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Userdto.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Models\\Userdto.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Models\\Userdto.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Models\\Userdto.cs",
+              "RelativeToolTip": "AuthWebApi\\Models\\Userdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:51:12.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250808120511_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250808120511_Initial.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Migrations\\20250808120511_Initial.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250808120511_Initial.cs",
+              "RelativeToolTip": "AuthWebApi\\Migrations\\20250808120511_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:05:11.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Services\\IAuthService.cs",
+              "RelativeToolTip": "AuthWebApi\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T08:52:38.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthWebApi.http",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\AuthWebApi.http",
+              "RelativeDocumentMoniker": "AuthWebApi\\AuthWebApi.http",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\AuthWebApi.http",
+              "RelativeToolTip": "AuthWebApi\\AuthWebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-08T10:16:52.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250808120907_intial.cs",
+              "DocumentMoniker": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250808120907_intial.cs",
+              "RelativeDocumentMoniker": "AuthWebApi\\Migrations\\20250808120907_intial.cs",
+              "ToolTip": "C:\\Users\\rajah\\Documents\\AuthWebApi\\AuthWebApi\\Migrations\\20250808120907_intial.cs",
+              "RelativeToolTip": "AuthWebApi\\Migrations\\20250808120907_intial.cs",
+              "ViewState": "AgIAAAAAAABAZmZmZmYUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:09:07.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
